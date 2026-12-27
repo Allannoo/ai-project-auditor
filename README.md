@@ -2,7 +2,7 @@
 
 **Windows x64** · **Pro бесплатно / Free Pro** · CLI · MCP
 
-[Скачать после публикации / Releases](https://github.com/Allannoo/ai-project-auditor/releases) · [Установка / Setup](PRO.md) · [MCP](mcp.example.json) · [Что нового / Release notes](RELEASE.md)
+[**Скачать / Download Windows x64**](https://github.com/Allannoo/ai-project-auditor/releases/download/v1.0.0-free-pro.1/auditor-free-pro-windows-x64.zip) · [SHA-256](https://github.com/Allannoo/ai-project-auditor/releases/download/v1.0.0-free-pro.1/auditor-free-pro-windows-x64.zip.sha256) · [v1.0.0-free-pro.1](https://github.com/Allannoo/ai-project-auditor/releases/tag/v1.0.0-free-pro.1) · [Установка / Setup](PRO.md) · [MCP](mcp.example.json) · [Что нового / Release notes](RELEASE.md)
 
 Проверьте, достаточно ли подтверждений для выпуска приложения. Просмотрите замечания, привязанные к файлам, и отметьте критерии, по которым ещё нужны результаты проверок.
 
@@ -20,9 +20,9 @@ Check whether a project has enough evidence for release. Review findings linked 
 
 ## Первый отчёт · First report
 
-После публикации скачайте `auditor-free-pro-windows-x64.zip` в [Releases](https://github.com/Allannoo/ai-project-auditor/releases), проверьте контрольную сумму и распакуйте в отдельную папку. Откройте в ней PowerShell. Команда использует файлы из комплекта. Для английского отчёта замените `ru` на `en`.
+Скачайте `auditor-free-pro-windows-x64.zip` в [Releases](https://github.com/Allannoo/ai-project-auditor/releases/tag/v1.0.0-free-pro.1), проверьте контрольную сумму и распакуйте в отдельную папку. Откройте в ней PowerShell. Команда использует файлы из комплекта. Для английского отчёта замените `ru` на `en`.
 
-After publication, get the Windows ZIP from Releases, verify its checksum and extract it to a new folder. Open PowerShell there. This command uses bundled inputs. Replace `ru` with `en` for English.
+Get the Windows ZIP from Releases, verify its checksum and extract it to a new folder. Open PowerShell there. This command uses bundled inputs. Replace `ru` with `en` for English.
 
 ```powershell
 .\auditor.cmd scan --root sample --pro --format html --output report.html --lang ru
