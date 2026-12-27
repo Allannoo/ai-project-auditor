@@ -1,12 +1,9 @@
 {
   "mcpServers": {
     "auditor": {
-      "command": "C:\\Tools\\auditor\\runtime\\python.exe",
+      "command": "C:\\Tools\\auditor\\Start.exe",
       "args": [
-        "-I",
-        "-B",
-        "-c",
-        "import main; raise SystemExit(main.main('auditor','AI Project Auditor','1.0.0-free-pro.1'))",
+        "--cli",
         "mcp",
         "--root",
         "C:\\Work\\Sample"
