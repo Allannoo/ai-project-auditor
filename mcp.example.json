@@ -6,7 +6,7 @@
         "-I",
         "-B",
         "-c",
-        "import main; raise SystemExit(main.main('auditor','AI Project Auditor','0.1.0-preview.5'))",
+        "import main; raise SystemExit(main.main('auditor','AI Project Auditor','1.0.0-free-pro.1'))",
         "mcp",
         "--root",
         "C:\\Work\\Sample"
